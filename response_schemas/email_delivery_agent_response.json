@@ -1,0 +1,44 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "69a3d65688dd2763fb5822dc",
+  "description": "Sends approved email drafts, replies, and follow-up reminders via Gmail after user review and approval.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "status": "string",
+      "message_id": "string",
+      "delivery_details": {
+        "recipient": "string",
+        "subject": "string",
+        "sent_at": "string",
+        "thread_id": "string"
+      },
+      "reminder_scheduled": {
+        "is_scheduled": "boolean",
+        "reminder_date": "string",
+        "reminder_content": "string"
+      },
+      "confirmation_message": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "status": "sample string",
+      "message_id": "sample string",
+      "delivery_details": {
+        "recipient": "sample string",
+        "subject": "sample string",
+        "sent_at": "sample string",
+        "thread_id": "sample string"
+      },
+      "reminder_scheduled": {
+        "is_scheduled": false,
+        "reminder_date": "sample string",
+        "reminder_content": "sample string"
+      },
+      "confirmation_message": "sample string"
+    }
+  }
+}

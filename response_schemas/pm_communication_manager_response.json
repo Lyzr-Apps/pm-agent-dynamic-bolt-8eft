@@ -1,0 +1,102 @@
+{
+  "agent_name": "PM Communication Manager",
+  "agent_id": "69a3d65603492e644552d547",
+  "description": "Coordinates thread analysis, content generation, and roadmap monitoring sub-agents; aggregates results into polished stakeholder-ready outputs with balanced hybrid tone for product managers.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "request_type": "string",
+      "content": {
+        "subject": "string",
+        "body": "string",
+        "summary": "string",
+        "detail_sections": [
+          {
+            "section_title": "string",
+            "content": "string"
+          }
+        ],
+        "talking_points": [
+          "string"
+        ],
+        "tone": "string"
+      },
+      "thread_context": {
+        "threads_analyzed_count": "number",
+        "key_points": [
+          "string"
+        ],
+        "overall_sentiment": "string"
+      },
+      "roadmap_flags": [
+        {
+          "type": "string",
+          "severity": "string",
+          "description": "string",
+          "recommended_action": "string"
+        }
+      ],
+      "action_items": [
+        {
+          "action": "string",
+          "owner": "string",
+          "deadline": "string",
+          "status": "string"
+        }
+      ],
+      "recommended_next_steps": [
+        "string"
+      ],
+      "overall_risk_level": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "request_type": "sample string",
+      "content": {
+        "subject": "sample string",
+        "body": "sample string",
+        "summary": "sample string",
+        "detail_sections": [
+          {
+            "section_title": "sample string",
+            "content": "sample string"
+          }
+        ],
+        "talking_points": [
+          "sample string"
+        ],
+        "tone": "sample string"
+      },
+      "thread_context": {
+        "threads_analyzed_count": 0,
+        "key_points": [
+          "sample string"
+        ],
+        "overall_sentiment": "sample string"
+      },
+      "roadmap_flags": [
+        {
+          "type": "sample string",
+          "severity": "sample string",
+          "description": "sample string",
+          "recommended_action": "sample string"
+        }
+      ],
+      "action_items": [
+        {
+          "action": "sample string",
+          "owner": "sample string",
+          "deadline": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "recommended_next_steps": [
+        "sample string"
+      ],
+      "overall_risk_level": "sample string"
+    }
+  }
+}
